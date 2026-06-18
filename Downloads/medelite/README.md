@@ -10,9 +10,9 @@
 
 ## Live Demo
 
-🔗 **[Live App — Vercel](PLACEHOLDER_VERCEL_URL)**
+🔗 **[Live App — Vercel](https://medelite-facility-assessment-plum.vercel.app)**
 
-📁 **[GitHub Repository](PLACEHOLDER_GITHUB_URL)**
+📁 **[GitHub Repository](https://github.com/namansingh27/medelite-facility-assessment)**
 
 ---
 
@@ -26,7 +26,7 @@ A production-quality web application that allows Medelite Directors to evaluate 
 
 ```bash
 # 1. Clone the repository
-git clone PLACEHOLDER_GITHUB_URL
+git clone https://github.com/namansingh27/medelite-facility-assessment.git
 cd medelite
 
 # 2. Install dependencies
