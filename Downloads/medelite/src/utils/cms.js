@@ -1,5 +1,5 @@
-const IS_DEV = import.meta.env.DEV
-const CMS_BASE = IS_DEV ? '/cms-api' : 'https://data.cms.gov'
+// Always use /cms-api — proxied by Vite in dev, by Vercel rewrites in production
+const CMS_BASE = '/cms-api'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // CMS Provider Data Catalog — Verified Dataset IDs (June 2026)
