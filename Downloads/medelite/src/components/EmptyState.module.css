@@ -1,0 +1,167 @@
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  min-height: 340px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  animation: fadeIn 0.3s ease both;
+}
+
+/* ── Left panel ──────────────────────────────────────────── */
+
+.left {
+  padding: 52px 56px 52px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.brandMark {
+  width: 30px;
+  height: 30px;
+  background: var(--navy-900);
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  font-family: var(--font-sans);
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  flex-shrink: 0;
+}
+
+.brandLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.heading {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.6px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  max-width: 400px;
+}
+
+.body {
+  font-size: 14px;
+  color: var(--text-tertiary);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  max-width: 400px;
+}
+
+/* ── Workflow steps ───────────────────────────────────────── */
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+}
+
+.stepIcon {
+  display: flex;
+  align-items: center;
+  color: var(--navy-900);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .stepIcon {
+  color: var(--blue-400);
+}
+
+.stepText {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.stepArrow {
+  font-size: 13px;
+  color: var(--border-default);
+  line-height: 1;
+  padding: 0 2px;
+  user-select: none;
+}
+
+/* ── Right illustration panel ────────────────────────────── */
+
+.right {
+  position: relative;
+  background-color: var(--bg-subtle);
+  background-image: radial-gradient(circle, var(--border-default) 1px, transparent 1px);
+  background-size: 22px 22px;
+  border-left: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  overflow: hidden;
+}
+
+/* Soft fade at the left edge so grid blends into the left panel */
+.right::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--bg-subtle) 0%, transparent 28%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.svgCard {
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 8px 24px rgba(15,23,42,0.10)) drop-shadow(0 2px 6px rgba(15,23,42,0.06));
+  max-width: 100%;
+}
+
+[data-theme="dark"] .svgCard {
+  filter: drop-shadow(0 8px 32px rgba(0,0,0,0.5)) drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+}
+
+/* ── Responsive collapse ─────────────────────────────────── */
+
+@media (max-width: 860px) {
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+  .right {
+    display: none;
+  }
+  .left {
+    padding: 40px 32px;
+  }
+  .heading {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,196 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ── Primitive palette ─────────────────────────────────── */
+  --navy-950: #060E1C;
+  --navy-900: #0A1628;
+  --navy-800: #0F2040;
+  --navy-700: #162D58;
+  --navy-600: #1E3A70;
+  --navy-400: #3B5998;
+
+  --blue-600: #1B4FD8;
+  --blue-500: #2563EB;
+  --blue-400: #3B82F6;
+  --blue-100: #DBEAFE;
+  --blue-50:  #EFF6FF;
+
+  --slate-900: #0F172A;
+  --slate-800: #1E293B;
+  --slate-700: #334155;
+  --slate-600: #475569;
+  --slate-500: #64748B;
+  --slate-400: #94A3B8;
+  --slate-300: #CBD5E1;
+  --slate-200: #E2E8F0;
+  --slate-100: #F1F5F9;
+  --slate-50:  #F8FAFC;
+
+  --green-700: #065F46;
+  --green-600: #059669;
+  --green-500: #10B981;
+  --green-100: #D1FAE5;
+  --green-50:  #ECFDF5;
+
+  --amber-700: #92400E;
+  --amber-500: #F59E0B;
+  --amber-100: #FEF3C7;
+  --amber-50:  #FFFBEB;
+
+  --red-700:  #991B1B;
+  --red-500:  #EF4444;
+  --red-100:  #FEE2E2;
+  --red-50:   #FEF2F2;
+
+  --white: #FFFFFF;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', 'Fira Code', 'Courier New', monospace;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+
+  /* ── Semantic tokens — light mode defaults ─────────────── */
+  --bg-page:    var(--slate-50);
+  --bg-surface: #FFFFFF;
+  --bg-subtle:  var(--slate-50);
+  --bg-sunken:  var(--slate-100);
+
+  --text-primary:     var(--slate-900);
+  --text-secondary:   var(--slate-600);
+  --text-tertiary:    var(--slate-500);
+  --text-muted:       var(--slate-400);
+  --text-placeholder: var(--slate-300);
+
+  --border-default: var(--slate-200);
+  --border-subtle:  var(--slate-100);
+
+  /* Rating card tint pairs */
+  --rating-green-bg:      #ECFDF5;
+  --rating-green-border:  #A7F3D0;
+  --rating-amber-bg:      #FFFBEB;
+  --rating-amber-border:  #FDE68A;
+  --rating-red-bg:        #FEF2F2;
+  --rating-red-border:    #FECACA;
+  --rating-neutral-bg:    #F8FAFC;
+  --rating-neutral-border:#E2E8F0;
+}
+
+/* ── Dark mode overrides ───────────────────────────────────── */
+[data-theme="dark"] {
+  --bg-page:    #0D1521;
+  --bg-surface: #162032;
+  --bg-subtle:  #1B2840;
+  --bg-sunken:  #111826;
+
+  --text-primary:     #E2E8F0;
+  --text-secondary:   #94A3B8;
+  --text-tertiary:    #64748B;
+  --text-muted:       #4E6482;
+  --text-placeholder: #3A4F68;
+
+  --border-default: #253347;
+  --border-subtle:  #1B2D45;
+
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+
+  --rating-green-bg:      rgba(5, 150, 105, 0.15);
+  --rating-green-border:  rgba(52, 211, 153, 0.25);
+  --rating-amber-bg:      rgba(217, 119, 6, 0.15);
+  --rating-amber-border:  rgba(251, 191, 36, 0.2);
+  --rating-red-bg:        rgba(220, 38, 38, 0.15);
+  --rating-red-border:    rgba(252, 165, 165, 0.2);
+  --rating-neutral-bg:    rgba(100, 116, 139, 0.1);
+  --rating-neutral-border:rgba(100, 116, 139, 0.2);
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+input, select, textarea, button {
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--blue-600);
+  text-decoration: none;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.75); }
+}
+
+.animate-fadeInUp    { animation: fadeInUp 0.35s ease both; }
+.animate-fadeIn      { animation: fadeIn 0.25s ease both; }
+.animate-slideInRight{ animation: slideInRight 0.3s ease both; }
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.label-xs {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.scrollbar-thin::-webkit-scrollbar { width: 4px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: var(--slate-200); border-radius: 2px; }

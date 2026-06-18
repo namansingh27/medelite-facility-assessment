@@ -1,0 +1,195 @@
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  margin-bottom: 16px;
+  animation: fadeInUp 0.3s ease both;
+}
+
+.top {
+  padding: 22px 24px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nameBlock {
+  flex: 1;
+  min-width: 0;
+}
+
+.overrideBanner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--blue-600);
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+}
+
+[data-theme="dark"] .overrideBanner {
+  background: rgba(27, 79, 216, 0.15);
+  border-color: rgba(59, 130, 246, 0.25);
+  color: var(--blue-400);
+}
+
+.overrideOriginal {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.3px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.location {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.locationIcon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.chips {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.chip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.chip_ccn {
+  background: var(--navy-900);
+  color: white;
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+}
+
+[data-theme="dark"] .chip_ccn {
+  background: rgba(27, 79, 216, 0.25);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: var(--blue-400);
+}
+
+.chip_state {
+  background: var(--blue-50);
+  color: var(--blue-600);
+  border: 1px solid var(--blue-100);
+}
+
+[data-theme="dark"] .chip_state {
+  background: rgba(27, 79, 216, 0.15);
+  border-color: rgba(59, 130, 246, 0.25);
+  color: var(--blue-400);
+}
+
+.chip_default {
+  background: var(--bg-sunken);
+  color: var(--text-secondary);
+}
+
+.medicareLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue-600);
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+.medicareLink:hover { background: var(--blue-100); }
+
+[data-theme="dark"] .medicareLink {
+  background: rgba(27, 79, 216, 0.15);
+  border-color: rgba(59, 130, 246, 0.25);
+  color: var(--blue-400);
+}
+
+[data-theme="dark"] .medicareLink:hover {
+  background: rgba(27, 79, 216, 0.25);
+}
+
+.tiles {
+  display: flex;
+  gap: 0;
+  flex-wrap: wrap;
+  padding: 0 4px 4px;
+}
+
+.tile {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 20px;
+  border-right: 1px solid var(--border-subtle);
+  min-width: 140px;
+  flex: 1;
+}
+
+.tile:last-child {
+  border-right: none;
+}
+
+.tileHighlight {
+  background: var(--bg-subtle);
+}
+
+.tileIcon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.tileLabel {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+
+.tileValue {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}

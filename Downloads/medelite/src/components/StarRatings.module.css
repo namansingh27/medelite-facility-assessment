@@ -1,0 +1,128 @@
+.wrap {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  margin-bottom: 16px;
+  animation: fadeInUp 0.35s ease both;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.source {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.card {
+  background: var(--card-bg);
+  border-right: 1px solid var(--border-subtle);
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.3s ease both;
+  transition: transform 0.15s;
+}
+
+.card:last-child {
+  border-right: none;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  z-index: 1;
+  box-shadow: var(--shadow-md);
+}
+
+.barTop {
+  height: 4px;
+  background: var(--card-bar);
+}
+
+.cardInner {
+  padding: 16px 18px 18px;
+}
+
+.cardLabel {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-tertiary);
+  margin-bottom: 10px;
+}
+
+.scoreRow {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.scoreNum {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--card-color);
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.scoreOf {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.cardSub {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.body {
+  display: flex;
+  gap: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  flex: 1;
+}
+
+.chartWrap {
+  width: 240px;
+  border-left: 1px solid var(--border-subtle);
+  padding: 12px 8px 8px;
+  flex-shrink: 0;
+}
+
+.chartLabel {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 4px;
+}
